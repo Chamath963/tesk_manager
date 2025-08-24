@@ -13,7 +13,7 @@ ai_bp = Blueprint('ai', __name__)
 
 # Initialize OpenAI client
 client = openai.OpenAI(
-    api_key=os.getenv('OPENAI_API_KEY'),
+  api_key=os.getenv(\'OPENAI_API_KEY\'),
     base_url=os.getenv('OPENAI_API_BASE')
 )
 
